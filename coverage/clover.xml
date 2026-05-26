@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1779808964750" clover="3.2.0">
+  <project timestamp="1779808964751" name="All files">
+    <metrics statements="60" coveredstatements="60" conditionals="42" coveredconditionals="42" methods="17" coveredmethods="17" elements="119" coveredelements="119" complexity="0" loc="60" ncloc="60" packages="1" files="3" classes="3"/>
+    <file name="numberUtils.js" path="C:\Users\SENA\Desktop\Ejercicios_base\Ejercicio 1\src\numberUtils.js">
+      <metrics statements="20" coveredstatements="20" conditionals="19" coveredconditionals="19" methods="3" coveredmethods="3"/>
+      <line num="3" count="6" type="cond" truecount="4" falsecount="0"/>
+      <line num="4" count="2" type="stmt"/>
+      <line num="6" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="7" count="1" type="stmt"/>
+      <line num="10" count="3" type="cond" truecount="4" falsecount="0"/>
+      <line num="12" count="2" type="stmt"/>
+      <line num="13" count="2" type="stmt"/>
+      <line num="14" count="6" type="stmt"/>
+      <line num="16" count="2" type="stmt"/>
+      <line num="21" count="8" type="cond" truecount="5" falsecount="0"/>
+      <line num="22" count="3" type="stmt"/>
+      <line num="25" count="5" type="stmt"/>
+      <line num="26" count="5" type="stmt"/>
+      <line num="27" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="28" count="2" type="stmt"/>
+      <line num="31" count="3" type="stmt"/>
+      <line num="36" count="8" type="cond" truecount="2" falsecount="0"/>
+      <line num="37" count="1" type="stmt"/>
+      <line num="39" count="7" type="stmt"/>
+      <line num="43" count="1" type="stmt"/>
+    </file>
+    <file name="stringProcessor.js" path="C:\Users\SENA\Desktop\Ejercicios_base\Ejercicio 1\src\stringProcessor.js">
+      <metrics statements="20" coveredstatements="20" conditionals="14" coveredconditionals="14" methods="3" coveredmethods="3"/>
+      <line num="3" count="5" type="cond" truecount="4" falsecount="0"/>
+      <line num="4" count="2" type="stmt"/>
+      <line num="7" count="3" type="stmt"/>
+      <line num="10" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="11" count="1" type="stmt"/>
+      <line num="14" count="2" type="stmt"/>
+      <line num="15" count="2" type="stmt"/>
+      <line num="16" count="2" type="stmt"/>
+      <line num="17" count="2" type="stmt"/>
+      <line num="19" count="2" type="stmt"/>
+      <line num="24" count="6" type="cond" truecount="2" falsecount="0"/>
+      <line num="25" count="1" type="stmt"/>
+      <line num="29" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="30" count="2" type="stmt"/>
+      <line num="34" count="3" type="stmt"/>
+      <line num="39" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="40" count="1" type="stmt"/>
+      <line num="43" count="4" type="stmt"/>
+      <line num="45" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="48" count="1" type="stmt"/>
+    </file>
+    <file name="taskManager.js" path="C:\Users\SENA\Desktop\Ejercicios_base\Ejercicio 1\src\taskManager.js">
+      <metrics statements="20" coveredstatements="20" conditionals="9" coveredconditionals="9" methods="11" coveredmethods="11"/>
+      <line num="3" count="8" type="stmt"/>
+      <line num="4" count="8" type="stmt"/>
+      <line num="9" count="12" type="cond" truecount="5" falsecount="0"/>
+      <line num="10" count="2" type="stmt"/>
+      <line num="13" count="10" type="stmt"/>
+      <line num="20" count="10" type="stmt"/>
+      <line num="21" count="10" type="stmt"/>
+      <line num="26" count="5" type="stmt"/>
+      <line num="27" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="28" count="1" type="stmt"/>
+      <line num="30" count="3" type="stmt"/>
+      <line num="31" count="3" type="stmt"/>
+      <line num="36" count="2" type="stmt"/>
+      <line num="37" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="38" count="1" type="stmt"/>
+      <line num="40" count="1" type="stmt"/>
+      <line num="45" count="2" type="stmt"/>
+      <line num="50" count="2" type="stmt"/>
+      <line num="55" count="5" type="stmt"/>
+      <line num="60" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>
